@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+openai
+langchain
+langchain-openai
+pydantic
+pydantic-settings
+pytest
